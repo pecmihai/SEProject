@@ -147,12 +147,14 @@ export default function Library() {
     setSelectedCategory(value);
     setCurrentPage(0);
     const baseQuery = searchQuery.trim() || "books";
+    let finalQuery: string;
     if (value === "all") {
-      searchBooks(baseQuery, "relevance", 0, itemsPerPage);
+      finalQuery = baseQuery;
     } else {
-      const categoryQuery = `${baseQuery} ${value}`;
-      searchBooks(categoryQuery, "relevance", 0, itemsPerPage);
+      finalQuery = `${baseQuery} ${value}`;
     }
+    setLastSearchQuery(finalQuery);
+    searchBooks(finalQuery, "relevance", 0, itemsPerPage);
   };
 
   const handleToggleFavorites = useCallback(() => {

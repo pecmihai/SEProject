@@ -200,7 +200,7 @@ export default function Index() {
               repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(59,130,246,0.05) 40px, rgba(59,130,246,0.05) 80px),
               repeating-linear-gradient(90deg, transparent, transparent 30px, rgba(34,197,94,0.03) 30px, rgba(34,197,94,0.03) 60px)
             `,
-            backgroundSize: '100% 100%, 100% 200px, 200px 100%'
+            backgroundSize: "100% 100%, 100% 200px, 200px 100%",
           }}
         ></div>
 

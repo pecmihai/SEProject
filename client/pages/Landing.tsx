@@ -12,20 +12,29 @@ import {
 
 export default function Landing() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 relative">
+      {/* Faded Library Background */}
+      <div
+        className="absolute inset-0 opacity-20 pointer-events-none"
+        style={{
+          backgroundImage: `url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 800%22><defs><pattern id=%22books%22 x=%220%22 y=%220%22 width=%2240%22 height=%2280%22 patternUnits=%22userSpaceOnUse%22><rect x=%222%22 y=%225%22 width=%228%22 height=%2270%22 fill=%22%234c9aff%22 opacity=%220.3%22/><rect x=%2212%22 y=%228%22 width=%228%22 height=%2265%22 fill=%22%2306b6d4%22 opacity=%220.3%22/><rect x=%2222%22 y=%223%22 width=%228%22 height=%2272%22 fill=%22%239333ea%22 opacity=%220.2%22/><rect x=%2232%22 y=%226%22 width=%228%22 height=%2268%22 fill=%22%23ec4899%22 opacity=%220.2%22/></pattern></defs><rect width=%221200%22 height=%22800%22 fill=%22%231e293b%22/><rect width=%221200%22 height=%22800%22 fill=%22url(%23books)%22/></svg>')`,
+          backgroundSize: '200px 160px',
+          backgroundPosition: 'center',
+        }}
+      ></div>
       {/* Navigation */}
       <header className="sticky top-0 z-50 bg-slate-900/80 backdrop-blur border-b border-blue-500/30">
         <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 group">
-            <div className="bg-gradient-to-br from-blue-500 via-cyan-500 to-blue-600 rounded-lg p-3 group-hover:shadow-2xl group-hover:shadow-blue-500/50 transition-all duration-300">
-              <BookOpen className="h-6 w-6 text-white" />
+          <Link to="/" className="flex items-center gap-3 group relative z-20">
+            <div className="bg-gradient-to-br from-purple-600 via-blue-500 via-cyan-400 to-pink-500 rounded-xl p-3 group-hover:shadow-3xl group-hover:shadow-purple-500/80 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
+              <BookOpen className="h-7 w-7 text-white drop-shadow-lg" />
             </div>
             <div className="hidden sm:block">
-              <h1 className="font-black text-2xl bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">
+              <h1 className="font-black text-2xl bg-gradient-to-r from-purple-400 via-blue-400 via-cyan-300 to-pink-400 bg-clip-text text-transparent drop-shadow-lg">
                 Big Library
               </h1>
-              <p className="text-xs text-blue-300/80 font-semibold tracking-widest">
+              <p className="text-xs font-black bg-gradient-to-r from-purple-300 via-cyan-300 to-pink-300 bg-clip-text text-transparent tracking-widest">
                 KNOWLEDGE PALACE
               </p>
             </div>
@@ -257,14 +266,6 @@ export default function Landing() {
       <footer className="border-t border-blue-500/30 bg-slate-900/80 py-12">
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center gap-8">
-            <div className="flex items-center gap-3">
-              <div className="bg-gradient-to-br from-blue-500 via-cyan-500 to-blue-600 rounded-lg p-2">
-                <BookOpen className="h-5 w-5 text-white" />
-              </div>
-              <span className="font-black text-xl bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-                Big Library
-              </span>
-            </div>
             <p className="text-sm text-blue-300/60 font-semibold">
               © 2026 Big Library. All rights reserved.
             </p>

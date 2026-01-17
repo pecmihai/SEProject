@@ -74,15 +74,15 @@ export default function Articles() {
             <Link to="/" className="flex items-center gap-3 group">
               <ChevronLeft className="h-5 w-5 text-blue-300 group-hover:text-blue-200 transition-colors" />
             </Link>
-            <Link to="/" className="flex items-center gap-3 group">
-              <div className="bg-gradient-to-br from-blue-500 via-cyan-500 to-blue-600 rounded-lg p-2 group-hover:shadow-2xl group-hover:shadow-blue-500/50 transition-all duration-300">
-                <BookOpen className="h-6 w-6 text-white" />
+            <Link to="/" className="flex items-center gap-3 group relative z-20">
+              <div className="bg-gradient-to-br from-purple-600 via-blue-500 via-cyan-400 to-pink-500 rounded-xl p-3 group-hover:shadow-3xl group-hover:shadow-purple-500/80 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
+                <BookOpen className="h-7 w-7 text-white drop-shadow-lg" />
               </div>
               <div className="hidden sm:block">
-                <h1 className="font-black text-xl bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">
+                <h1 className="font-black text-2xl bg-gradient-to-r from-purple-400 via-blue-400 via-cyan-300 to-pink-400 bg-clip-text text-transparent drop-shadow-lg">
                   Big Library
                 </h1>
-                <p className="text-xs text-blue-300/80 font-semibold tracking-widest">
+                <p className="text-xs font-black bg-gradient-to-r from-purple-300 via-cyan-300 to-pink-300 bg-clip-text text-transparent tracking-widest">
                   KNOWLEDGE PALACE
                 </p>
               </div>
@@ -364,14 +364,6 @@ export default function Articles() {
       <footer className="border-t border-blue-500/30 bg-slate-900/80 py-12">
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center gap-8">
-            <div className="flex items-center gap-3">
-              <div className="bg-gradient-to-br from-blue-500 via-cyan-500 to-blue-600 rounded-lg p-2">
-                <BookOpen className="h-5 w-5 text-white" />
-              </div>
-              <span className="font-black text-lg bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-                Big Library
-              </span>
-            </div>
             <p className="text-sm text-blue-300/60 font-semibold">
               © 2026 Big Library. All rights reserved.
             </p>

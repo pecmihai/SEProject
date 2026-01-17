@@ -138,6 +138,7 @@ export default function Library() {
     setSelectedCategory("all");
     setShowFavorites(false);
     const query = searchQuery.trim() || "books";
+    setLastSearchQuery(query);
     searchBooks(query, "relevance", 0, itemsPerPage);
   };
 

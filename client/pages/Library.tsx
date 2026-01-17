@@ -64,7 +64,7 @@ export default function Library() {
 
   // Handle pagination changes
   useEffect(() => {
-    if (!showFavorites && totalItems > 0 && currentPage > 0) {
+    if (!showFavorites && currentPage > 0) {
       const query = searchQuery.trim() || "books";
       searchBooks(query, "relevance", currentPage * itemsPerPage, itemsPerPage);
     }

@@ -26,12 +26,12 @@ export default function Index() {
   const navigate = useNavigate();
   const { books, loading: booksLoading, searchBooks } = useGoogleBooks();
   const [menuOpen, setMenuOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState("computer science");
+  const [searchQuery, setSearchQuery] = useState("");
 
   useEffect(() => {
-    // Load featured books on mount
-    searchBooks("computer science", "relevance", 0, 12);
-  }, []);
+    // Load featured books on mount with popular query
+    searchBooks("popular books", "relevance", 0, 12);
+  }, [searchBooks]);
 
   const handleLogout = async () => {
     try {

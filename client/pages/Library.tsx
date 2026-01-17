@@ -36,6 +36,7 @@ export default function Library() {
   const [showFavorites, setShowFavorites] = useState(false);
   const [favorites, setFavorites] = useState<FavoriteBook[]>([]);
   const [favoritesLoading, setFavoritesLoading] = useState(false);
+  const [lastSearchQuery, setLastSearchQuery] = useState<string>("books");
   const itemsPerPage = 20;
   const initialLoadDone = useRef(false);
 

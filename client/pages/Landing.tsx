@@ -264,8 +264,8 @@ export default function Landing() {
 
       {/* Footer */}
       <footer className="border-t border-blue-500/30 bg-slate-900/80 py-12">
-        <div className="container mx-auto px-4 flex flex-col">
-          <div className="text-sm text-blue-300/60 font-semibold ml-auto">
+        <div className="container mx-auto px-4 flex flex-col items-center">
+          <div className="text-sm text-blue-300/60 font-semibold text-center">
             © 2026 Big Library. All rights reserved.
           </div>
           <div />

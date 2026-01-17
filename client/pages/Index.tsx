@@ -525,14 +525,6 @@ export default function Index() {
           </div>
 
           <div className="border-t border-blue-500/30 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-            <div className="flex items-center gap-3">
-              <div className="bg-gradient-to-br from-blue-500 via-cyan-500 to-blue-600 rounded-lg p-2">
-                <BookOpen className="h-5 w-5 text-white" />
-              </div>
-              <span className="font-black text-lg bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-                Big Library
-              </span>
-            </div>
             <p className="text-sm text-blue-300/60 font-semibold">
               © 2026 Big Library. All rights reserved.
             </p>

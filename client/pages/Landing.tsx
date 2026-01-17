@@ -136,10 +136,10 @@ export default function Landing() {
               </div>
               <div className="p-8 bg-gradient-to-br from-cyan-500/20 to-cyan-600/10 border border-cyan-500/50 rounded-2xl backdrop-blur-sm hover:border-cyan-400 hover:from-cyan-500/30 transition-all duration-300 group">
                 <div className="text-5xl md:text-6xl font-black bg-gradient-to-r from-cyan-300 to-cyan-400 bg-clip-text text-transparent mb-2 group-hover:scale-110 transition-transform duration-300">
-                  1K+
+                  24/7
                 </div>
                 <p className="text-sm md:text-base text-cyan-200/80 font-bold uppercase tracking-widest">
-                  Articles
+                  Access
                 </p>
               </div>
               <div className="p-8 bg-gradient-to-br from-blue-700/20 to-blue-800/10 border border-blue-700/50 rounded-2xl backdrop-blur-sm hover:border-blue-600 hover:from-blue-700/30 transition-all duration-300 group">

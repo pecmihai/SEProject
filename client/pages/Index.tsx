@@ -3,7 +3,6 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "@/lib/auth-context";
 import { Button } from "@/components/ui/button";
 import {
-  BookOpen,
   Search,
   Users,
   BarChart3,
@@ -17,9 +16,11 @@ import {
   ChevronLeft,
   Sparkles,
   ArrowRight,
+  Library,
 } from "lucide-react";
 import { useGoogleBooks } from "@/lib/useGoogleBooks";
 import { BookCard } from "@/components/BookCard";
+import { AppLogo } from "@/components/AppLogo";
 
 export default function Index() {
   const { user, isAdmin, logOut } = useAuth();
@@ -29,9 +30,9 @@ export default function Index() {
   const [searchQuery, setSearchQuery] = useState("");
 
   useEffect(() => {
-    // Load featured books on mount with popular query
-    searchBooks("popular books", "relevance", 0, 12);
-  }, [searchBooks]);
+    // Load featured books on mount
+    searchBooks("books", "relevance", 0, 12);
+  }, []);
 
   const handleLogout = async () => {
     try {
@@ -56,14 +57,14 @@ export default function Index() {
         <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 group">
-            <div className="bg-gradient-to-br from-purple-600 via-blue-500 via-cyan-400 to-pink-500 rounded-xl p-3 group-hover:shadow-3xl group-hover:shadow-purple-500/80 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
-              <BookOpen className="h-7 w-7 text-white drop-shadow-lg" />
+            <div className="rounded-lg p-2 group-hover:shadow-2xl group-hover:shadow-blue-500/50 transition-all duration-300">
+              <AppLogo size="lg" className="text-white" />
             </div>
             <div className="hidden sm:block">
-              <h1 className="font-black text-2xl bg-gradient-to-r from-purple-400 via-blue-400 via-cyan-300 to-pink-400 bg-clip-text text-transparent drop-shadow-lg">
+              <h1 className="font-black text-xl bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">
                 Big Library
               </h1>
-              <p className="text-xs font-black bg-gradient-to-r from-purple-300 via-cyan-300 to-pink-300 bg-clip-text text-transparent tracking-widest">
+              <p className="text-xs text-blue-300/80 font-semibold tracking-widest">
                 KNOWLEDGE PALACE
               </p>
             </div>
@@ -190,24 +191,37 @@ export default function Index() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative py-20 md:py-32 overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
-        {/* Faded Library Background Image */}
+      <section className="relative py-20 md:py-32 overflow-hidden">
+        {/* Background library image */}
         <div
-          className="absolute inset-0 opacity-25 pointer-events-none"
+          className="absolute inset-0 opacity-10 blur-sm animate-pulse"
           style={{
-            backgroundImage: `
-              linear-gradient(90deg, rgba(15,23,42,0.8) 0%, transparent 50%, rgba(15,23,42,0.8) 100%),
-              repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(59,130,246,0.05) 40px, rgba(59,130,246,0.05) 80px),
-              repeating-linear-gradient(90deg, transparent, transparent 30px, rgba(34,197,94,0.03) 30px, rgba(34,197,94,0.03) 60px)
-            `,
-            backgroundSize: "100% 100%, 100% 200px, 200px 100%",
+            backgroundImage:
+              'url("https://images.pexels.com/photos/8045884/pexels-photo-8045884.jpeg")',
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            animationDuration: "6s",
           }}
         ></div>
 
-        {/* Decorative elements */}
-        <div className="absolute top-10 left-10 w-80 h-80 bg-purple-500/30 rounded-full blur-3xl opacity-40"></div>
+        {/* Decorative background elements */}
+        <div className="absolute top-10 left-10 w-80 h-80 bg-blue-500/20 rounded-full blur-3xl opacity-50 animate-pulse"></div>
         <div className="absolute bottom-0 right-10 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl opacity-50"></div>
-        <div className="absolute top-1/2 left-1/3 w-72 h-72 bg-pink-500/20 rounded-full blur-3xl opacity-30"></div>
+        <div
+          className="absolute top-1/2 right-1/3 w-72 h-72 bg-purple-500/15 rounded-full blur-3xl opacity-40 animate-pulse"
+          style={{ animationDuration: "3s" }}
+        ></div>
+        <div className="absolute -bottom-32 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl opacity-30"></div>
+        <div className="absolute top-1/4 -left-40 w-80 h-80 bg-indigo-500/15 rounded-full blur-3xl opacity-35"></div>
+
+        {/* Grid pattern overlay */}
+        <div className="absolute inset-0 opacity-[0.03] bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_1px)] bg-[size:50px_50px]"></div>
+
+        {/* Dark overlay for better text contrast */}
+        <div className="absolute inset-0 bg-gradient-to-b from-slate-900/60 via-slate-900/40 to-slate-900/60"></div>
+
+        {/* Animated gradient lines */}
+        <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-blue-500/30 to-transparent"></div>
 
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -274,10 +288,10 @@ export default function Index() {
               </div>
               <div className="p-6 bg-gradient-to-br from-cyan-500/20 to-cyan-600/10 border border-cyan-500/50 rounded-2xl backdrop-blur-sm group hover:border-cyan-400 transition-all duration-300">
                 <div className="text-4xl md:text-5xl font-black bg-gradient-to-r from-cyan-300 to-cyan-400 bg-clip-text text-transparent mb-2 group-hover:scale-110 transition-transform duration-300">
-                  500K+
+                  24/7
                 </div>
                 <p className="text-sm text-cyan-200/80 font-bold uppercase tracking-widest">
-                  Authors
+                  Access
                 </p>
               </div>
               <div className="p-6 bg-gradient-to-br from-blue-700/20 to-blue-800/10 border border-blue-700/50 rounded-2xl backdrop-blur-sm group hover:border-blue-600 transition-all duration-300">
@@ -295,6 +309,21 @@ export default function Index() {
 
       {/* Featured Books Section */}
       <section className="relative py-20 md:py-32">
+        {/* Background library image - subtle */}
+        <div
+          className="absolute inset-0 opacity-[0.08] blur-md"
+          style={{
+            backgroundImage:
+              'url("https://images.pexels.com/photos/8045884/pexels-photo-8045884.jpeg")',
+            backgroundSize: "cover",
+            backgroundPosition: "center right",
+          }}
+        ></div>
+
+        {/* Background blobs */}
+        <div className="absolute top-20 right-20 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl opacity-40"></div>
+        <div className="absolute bottom-10 left-10 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl opacity-30"></div>
+
         <div className="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_1px)] bg-[size:40px_40px]"></div>
 
         <div className="container mx-auto px-4 relative z-10">
@@ -349,7 +378,23 @@ export default function Index() {
       </section>
 
       {/* Features Section */}
-      <section className="relative py-20 md:py-32">
+      <section className="relative py-20 md:py-32 overflow-hidden">
+        {/* Background library image - very subtle */}
+        <div
+          className="absolute inset-0 opacity-[0.06] blur-lg"
+          style={{
+            backgroundImage:
+              'url("https://images.pexels.com/photos/8045884/pexels-photo-8045884.jpeg")',
+            backgroundSize: "cover",
+            backgroundPosition: "center left",
+          }}
+        ></div>
+
+        {/* Background blobs */}
+        <div className="absolute top-0 left-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl opacity-35 animate-pulse"></div>
+        <div className="absolute bottom-0 right-1/3 w-80 h-80 bg-blue-600/10 rounded-full blur-3xl opacity-30"></div>
+        <div className="absolute top-1/2 left-0 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl opacity-25"></div>
+
         <div className="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_1px)] bg-[size:40px_40px]"></div>
 
         <div className="container mx-auto px-4 relative z-10">
@@ -368,7 +413,7 @@ export default function Index() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
-                icon: <BookOpen className="h-10 w-10" />,
+                icon: <Library className="h-10 w-10" />,
                 title: "Vast Collection",
                 description:
                   "Access millions of books and articles from every discipline",
@@ -524,8 +569,16 @@ export default function Index() {
             </div>
           </div>
 
-          <div className="border-t border-blue-500/30 pt-8 flex justify-center items-center">
-            <p className="text-sm text-blue-300/60 font-semibold text-center">
+          <div className="border-t border-blue-500/30 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div className="flex items-center gap-3">
+              <div className="rounded-lg p-2">
+                <AppLogo size="md" className="text-white" />
+              </div>
+              <span className="font-black text-lg bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+                Big Library
+              </span>
+            </div>
+            <p className="text-sm text-blue-300/60 font-semibold">
               © 2026 Big Library. All rights reserved.
             </p>
           </div>

@@ -64,11 +64,11 @@ export default function Library() {
 
   // Handle pagination changes
   useEffect(() => {
-    if (!showFavorites && totalItems > 0 && currentPage > 0) {
+    if (!showFavorites && currentPage > 0) {
       const query = searchQuery.trim() || "books";
       searchBooks(query, "relevance", currentPage * itemsPerPage, itemsPerPage);
     }
-  }, [currentPage, searchBooks, showFavorites, totalItems]);
+  }, [currentPage, searchBooks, showFavorites, searchQuery]);
 
   const loadFavorites = useCallback(async () => {
     if (!user) {
@@ -205,7 +205,10 @@ export default function Library() {
 
   const displayedCount = showFavorites
     ? Math.min((currentPage + 1) * itemsPerPage, favorites.length)
-    : Math.min(currentPage * itemsPerPage + displayBooks.length, totalItems);
+    : Math.min(
+        currentPage * itemsPerPage + displayBooks.length,
+        totalItems,
+      );
 
   const totalCount = showFavorites ? favorites.length : totalItems;
 

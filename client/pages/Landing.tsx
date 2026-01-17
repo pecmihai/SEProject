@@ -18,8 +18,8 @@ export default function Landing() {
         className="absolute inset-0 opacity-20 pointer-events-none"
         style={{
           backgroundImage: `url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 800%22><defs><pattern id=%22books%22 x=%220%22 y=%220%22 width=%2240%22 height=%2280%22 patternUnits=%22userSpaceOnUse%22><rect x=%222%22 y=%225%22 width=%228%22 height=%2270%22 fill=%22%234c9aff%22 opacity=%220.3%22/><rect x=%2212%22 y=%228%22 width=%228%22 height=%2265%22 fill=%22%2306b6d4%22 opacity=%220.3%22/><rect x=%2222%22 y=%223%22 width=%228%22 height=%2272%22 fill=%22%239333ea%22 opacity=%220.2%22/><rect x=%2232%22 y=%226%22 width=%228%22 height=%2268%22 fill=%22%23ec4899%22 opacity=%220.2%22/></pattern></defs><rect width=%221200%22 height=%22800%22 fill=%22%231e293b%22/><rect width=%221200%22 height=%22800%22 fill=%22url(%23books)%22/></svg>')`,
-          backgroundSize: '200px 160px',
-          backgroundPosition: 'center',
+          backgroundSize: "200px 160px",
+          backgroundPosition: "center",
         }}
       ></div>
       {/* Navigation */}

@@ -67,7 +67,12 @@ export default function Library() {
   // Handle pagination changes
   useEffect(() => {
     if (!showFavorites && currentPage > 0) {
-      searchBooks(lastSearchQuery, "relevance", currentPage * itemsPerPage, itemsPerPage);
+      searchBooks(
+        lastSearchQuery,
+        "relevance",
+        currentPage * itemsPerPage,
+        itemsPerPage,
+      );
     }
   }, [currentPage, searchBooks, showFavorites, lastSearchQuery]);
 
@@ -209,10 +214,7 @@ export default function Library() {
 
   const displayedCount = showFavorites
     ? Math.min((currentPage + 1) * itemsPerPage, favorites.length)
-    : Math.min(
-        currentPage * itemsPerPage + displayBooks.length,
-        totalItems,
-      );
+    : Math.min(currentPage * itemsPerPage + displayBooks.length, totalItems);
 
   const totalCount = showFavorites ? favorites.length : totalItems;
 
@@ -227,7 +229,7 @@ export default function Library() {
             repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(59,130,246,0.05) 40px, rgba(59,130,246,0.05) 80px),
             repeating-linear-gradient(90deg, transparent, transparent 30px, rgba(34,197,94,0.03) 30px, rgba(34,197,94,0.03) 60px)
           `,
-          backgroundSize: '100% 100%, 100% 200px, 200px 100%'
+          backgroundSize: "100% 100%, 100% 200px, 200px 100%",
         }}
       ></div>
       {/* Navigation */}

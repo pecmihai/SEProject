@@ -74,7 +74,10 @@ export default function Articles() {
             <Link to="/" className="flex items-center gap-3 group">
               <ChevronLeft className="h-5 w-5 text-blue-300 group-hover:text-blue-200 transition-colors" />
             </Link>
-            <Link to="/" className="flex items-center gap-3 group relative z-20">
+            <Link
+              to="/"
+              className="flex items-center gap-3 group relative z-20"
+            >
               <div className="bg-gradient-to-br from-purple-600 via-blue-500 via-cyan-400 to-pink-500 rounded-xl p-3 group-hover:shadow-3xl group-hover:shadow-purple-500/80 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
                 <BookOpen className="h-7 w-7 text-white drop-shadow-lg" />
               </div>

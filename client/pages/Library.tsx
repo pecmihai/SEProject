@@ -64,11 +64,11 @@ export default function Library() {
 
   // Handle pagination changes
   useEffect(() => {
-    if (!showFavorites && currentPage > 0) {
+    if (!showFavorites && totalItems > 0 && currentPage > 0) {
       const query = searchQuery.trim() || "books";
       searchBooks(query, "relevance", currentPage * itemsPerPage, itemsPerPage);
     }
-  }, [currentPage, searchBooks, showFavorites]);
+  }, [currentPage, searchBooks, showFavorites, totalItems]);
 
   const loadFavorites = useCallback(async () => {
     if (!user) {

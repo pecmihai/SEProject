@@ -195,14 +195,20 @@ export default function Library() {
     ? Math.ceil(favorites.length / itemsPerPage)
     : Math.ceil(totalItems / itemsPerPage);
 
-  const paginatedBooks = displayBooks.slice(
-    currentPage * itemsPerPage,
-    (currentPage + 1) * itemsPerPage,
-  );
+  // For favorites, paginate locally; for library, books are already paginated from API
+  const paginatedBooks = showFavorites
+    ? displayBooks.slice(
+        currentPage * itemsPerPage,
+        (currentPage + 1) * itemsPerPage,
+      )
+    : displayBooks; // API already returns paginated results
 
   const displayedCount = showFavorites
     ? Math.min((currentPage + 1) * itemsPerPage, favorites.length)
-    : Math.min((currentPage + 1) * itemsPerPage, totalItems);
+    : Math.min(
+        currentPage * itemsPerPage + displayBooks.length,
+        totalItems,
+      );
 
   const totalCount = showFavorites ? favorites.length : totalItems;
 

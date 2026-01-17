@@ -1,32 +1,40 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import {
+  BookOpen,
   Users,
   BarChart3,
   LogIn,
   UserPlus,
   ArrowRight,
   Sparkles,
-  Library,
 } from "lucide-react";
-import { AppLogo } from "@/components/AppLogo";
 
 export default function Landing() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 relative">
+      {/* Faded Library Background */}
+      <div
+        className="absolute inset-0 opacity-20 pointer-events-none"
+        style={{
+          backgroundImage: `url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 800%22><defs><pattern id=%22books%22 x=%220%22 y=%220%22 width=%2240%22 height=%2280%22 patternUnits=%22userSpaceOnUse%22><rect x=%222%22 y=%225%22 width=%228%22 height=%2270%22 fill=%22%234c9aff%22 opacity=%220.3%22/><rect x=%2212%22 y=%228%22 width=%228%22 height=%2265%22 fill=%22%2306b6d4%22 opacity=%220.3%22/><rect x=%2222%22 y=%223%22 width=%228%22 height=%2272%22 fill=%22%239333ea%22 opacity=%220.2%22/><rect x=%2232%22 y=%226%22 width=%228%22 height=%2268%22 fill=%22%23ec4899%22 opacity=%220.2%22/></pattern></defs><rect width=%221200%22 height=%22800%22 fill=%22%231e293b%22/><rect width=%221200%22 height=%22800%22 fill=%22url(%23books)%22/></svg>')`,
+          backgroundSize: "200px 160px",
+          backgroundPosition: "center",
+        }}
+      ></div>
       {/* Navigation */}
       <header className="sticky top-0 z-50 bg-slate-900/80 backdrop-blur border-b border-blue-500/30">
         <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 group">
-            <div className="rounded-lg p-2 group-hover:shadow-2xl group-hover:shadow-blue-500/50 transition-all duration-300">
-              <AppLogo size="lg" className="text-white" />
+          <Link to="/" className="flex items-center gap-3 group relative z-20">
+            <div className="bg-gradient-to-br from-purple-600 via-blue-500 via-cyan-400 to-pink-500 rounded-xl p-3 group-hover:shadow-3xl group-hover:shadow-purple-500/80 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
+              <BookOpen className="h-7 w-7 text-white drop-shadow-lg" />
             </div>
             <div className="hidden sm:block">
-              <h1 className="font-black text-2xl bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">
+              <h1 className="font-black text-2xl bg-gradient-to-r from-purple-400 via-blue-400 via-cyan-300 to-pink-400 bg-clip-text text-transparent drop-shadow-lg">
                 Big Library
               </h1>
-              <p className="text-xs text-blue-300/80 font-semibold tracking-widest">
+              <p className="text-xs font-black bg-gradient-to-r from-purple-300 via-cyan-300 to-pink-300 bg-clip-text text-transparent tracking-widest">
                 KNOWLEDGE PALACE
               </p>
             </div>
@@ -59,36 +67,13 @@ export default function Landing() {
 
       {/* Hero Section */}
       <section className="relative py-32 md:py-48 overflow-hidden">
-        {/* Background library image */}
-        <div
-          className="absolute inset-0 opacity-15 blur-sm animate-pulse"
-          style={{
-            backgroundImage:
-              'url("https://images.pexels.com/photos/8045884/pexels-photo-8045884.jpeg")',
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            animationDuration: "6s",
-          }}
-        ></div>
-
         {/* Decorative elements */}
-        <div className="absolute top-10 left-10 w-80 h-80 bg-blue-500/20 rounded-full blur-3xl opacity-50 animate-pulse"></div>
+        <div className="absolute top-10 left-10 w-80 h-80 bg-blue-500/20 rounded-full blur-3xl opacity-50"></div>
         <div className="absolute bottom-0 right-10 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl opacity-50"></div>
-        <div
-          className="absolute top-1/3 right-1/4 w-64 h-64 bg-blue-600/10 rounded-full blur-3xl opacity-40 animate-pulse"
-          style={{ animationDuration: "3s" }}
-        ></div>
-        <div className="absolute -bottom-40 left-1/3 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl opacity-35"></div>
-        <div className="absolute top-1/4 -right-20 w-72 h-72 bg-indigo-500/15 rounded-full blur-3xl opacity-30"></div>
+        <div className="absolute top-1/3 right-1/4 w-64 h-64 bg-blue-600/10 rounded-full blur-3xl opacity-40"></div>
 
         {/* Grid pattern overlay */}
-        <div className="absolute inset-0 opacity-[0.03] bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_1px)] bg-[size:50px_50px]"></div>
-
-        {/* Dark overlay for better text contrast */}
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-900/60 via-slate-900/40 to-slate-900/60"></div>
-
-        {/* Animated gradient line */}
-        <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-500/30 to-transparent"></div>
+        <div className="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_1px)] bg-[size:40px_40px]"></div>
 
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-5xl mx-auto text-center">
@@ -151,10 +136,10 @@ export default function Landing() {
               </div>
               <div className="p-8 bg-gradient-to-br from-cyan-500/20 to-cyan-600/10 border border-cyan-500/50 rounded-2xl backdrop-blur-sm hover:border-cyan-400 hover:from-cyan-500/30 transition-all duration-300 group">
                 <div className="text-5xl md:text-6xl font-black bg-gradient-to-r from-cyan-300 to-cyan-400 bg-clip-text text-transparent mb-2 group-hover:scale-110 transition-transform duration-300">
-                  500K+
+                  24/7
                 </div>
                 <p className="text-sm md:text-base text-cyan-200/80 font-bold uppercase tracking-widest">
-                  Authors
+                  Access
                 </p>
               </div>
               <div className="p-8 bg-gradient-to-br from-blue-700/20 to-blue-800/10 border border-blue-700/50 rounded-2xl backdrop-blur-sm hover:border-blue-600 hover:from-blue-700/30 transition-all duration-300 group">
@@ -171,12 +156,7 @@ export default function Landing() {
       </section>
 
       {/* Features Section */}
-      <section className="relative py-24 md:py-32 overflow-hidden">
-        {/* Background blobs */}
-        <div className="absolute top-0 right-1/3 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl opacity-35"></div>
-        <div className="absolute bottom-10 left-10 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl opacity-30 animate-pulse"></div>
-        <div className="absolute top-1/2 right-0 w-72 h-72 bg-purple-500/10 rounded-full blur-3xl opacity-25"></div>
-
+      <section className="relative py-24 md:py-32">
         <div className="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_1px)] bg-[size:40px_40px]"></div>
 
         <div className="container mx-auto px-4 relative z-10">
@@ -195,7 +175,7 @@ export default function Landing() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
-                icon: <Library className="h-10 w-10" />,
+                icon: <BookOpen className="h-10 w-10" />,
                 title: "Vast Collection",
                 description:
                   "Access millions of books and articles from every discipline imaginable",
@@ -284,20 +264,11 @@ export default function Landing() {
 
       {/* Footer */}
       <footer className="border-t border-blue-500/30 bg-slate-900/80 py-12">
-        <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-8">
-            <div className="flex items-center gap-3">
-              <div className="rounded-lg p-2">
-                <AppLogo size="md" className="text-white" />
-              </div>
-              <span className="font-black text-xl bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-                Big Library
-              </span>
-            </div>
-            <p className="text-sm text-blue-300/60 font-semibold">
-              © 2026 Big Library. All rights reserved.
-            </p>
+        <div className="container mx-auto px-4 flex flex-col items-center">
+          <div className="text-sm text-blue-300/60 font-semibold text-center">
+            © 2026 Big Library. All rights reserved.
           </div>
+          <div />
         </div>
       </footer>
     </div>

@@ -217,7 +217,19 @@ export default function Library() {
   const totalCount = showFavorites ? favorites.length : totalItems;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 relative">
+      {/* Faded Library Background */}
+      <div
+        className="absolute inset-0 opacity-10 pointer-events-none"
+        style={{
+          backgroundImage: `
+            linear-gradient(90deg, rgba(15,23,42,0.8) 0%, transparent 50%, rgba(15,23,42,0.8) 100%),
+            repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(59,130,246,0.05) 40px, rgba(59,130,246,0.05) 80px),
+            repeating-linear-gradient(90deg, transparent, transparent 30px, rgba(34,197,94,0.03) 30px, rgba(34,197,94,0.03) 60px)
+          `,
+          backgroundSize: '100% 100%, 100% 200px, 200px 100%'
+        }}
+      ></div>
       {/* Navigation */}
       <header className="sticky top-0 z-50 bg-slate-900/80 backdrop-blur border-b border-blue-500/30">
         <nav className="container mx-auto px-4 py-4 flex items-center justify-between">

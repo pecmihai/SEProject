@@ -190,10 +190,24 @@ export default function Index() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative py-20 md:py-32 overflow-hidden">
+      <section className="relative py-20 md:py-32 overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
+        {/* Faded Library Background Image */}
+        <div
+          className="absolute inset-0 opacity-15"
+          style={{
+            backgroundImage: `
+              linear-gradient(90deg, rgba(15,23,42,0.8) 0%, transparent 50%, rgba(15,23,42,0.8) 100%),
+              repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(59,130,246,0.05) 40px, rgba(59,130,246,0.05) 80px),
+              repeating-linear-gradient(90deg, transparent, transparent 30px, rgba(34,197,94,0.03) 30px, rgba(34,197,94,0.03) 60px)
+            `,
+            backgroundSize: '100% 100%, 100% 200px, 200px 100%'
+          }}
+        ></div>
+
         {/* Decorative elements */}
-        <div className="absolute top-10 left-10 w-80 h-80 bg-blue-500/20 rounded-full blur-3xl opacity-50"></div>
+        <div className="absolute top-10 left-10 w-80 h-80 bg-purple-500/30 rounded-full blur-3xl opacity-40"></div>
         <div className="absolute bottom-0 right-10 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl opacity-50"></div>
+        <div className="absolute top-1/2 left-1/3 w-72 h-72 bg-pink-500/20 rounded-full blur-3xl opacity-30"></div>
 
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">

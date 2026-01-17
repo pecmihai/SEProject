@@ -193,7 +193,7 @@ export default function Index() {
       <section className="relative py-20 md:py-32 overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
         {/* Faded Library Background Image */}
         <div
-          className="absolute inset-0 opacity-15"
+          className="absolute inset-0 opacity-25 pointer-events-none"
           style={{
             backgroundImage: `
               linear-gradient(90deg, rgba(15,23,42,0.8) 0%, transparent 50%, rgba(15,23,42,0.8) 100%),

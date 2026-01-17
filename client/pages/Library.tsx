@@ -59,9 +59,10 @@ export default function Library() {
   useEffect(() => {
     if (!initialLoadDone.current) {
       initialLoadDone.current = true;
+      setLastSearchQuery("books");
       searchBooks("books", "relevance", 0, itemsPerPage);
     }
-  }, []);
+  }, [searchBooks]);
 
   // Handle pagination changes
   useEffect(() => {

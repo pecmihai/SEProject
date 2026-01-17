@@ -586,6 +586,7 @@ export default function Library() {
                   setSearchQuery("");
                   setCurrentPage(0);
                 }
+                setLastSearchQuery("books");
                 searchBooks("books", "relevance", 0, itemsPerPage);
               }}
             >

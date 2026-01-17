@@ -274,10 +274,10 @@ export default function Index() {
               </div>
               <div className="p-6 bg-gradient-to-br from-cyan-500/20 to-cyan-600/10 border border-cyan-500/50 rounded-2xl backdrop-blur-sm group hover:border-cyan-400 transition-all duration-300">
                 <div className="text-4xl md:text-5xl font-black bg-gradient-to-r from-cyan-300 to-cyan-400 bg-clip-text text-transparent mb-2 group-hover:scale-110 transition-transform duration-300">
-                  100K+
+                  500K+
                 </div>
                 <p className="text-sm text-cyan-200/80 font-bold uppercase tracking-widest">
-                  Active Users
+                  Authors
                 </p>
               </div>
               <div className="p-6 bg-gradient-to-br from-blue-700/20 to-blue-800/10 border border-blue-700/50 rounded-2xl backdrop-blur-sm group hover:border-blue-600 transition-all duration-300">

@@ -524,8 +524,8 @@ export default function Index() {
             </div>
           </div>
 
-          <div className="border-t border-blue-500/30 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-blue-300/60 font-semibold">
+          <div className="border-t border-blue-500/30 pt-8 flex justify-center items-center">
+            <p className="text-sm text-blue-300/60 font-semibold text-center">
               © 2026 Big Library. All rights reserved.
             </p>
           </div>

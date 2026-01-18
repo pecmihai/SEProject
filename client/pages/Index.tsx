@@ -193,16 +193,16 @@ export default function Index() {
 
       {/* Hero Section */}
       <section className="relative py-20 md:py-32 overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
-        {/* Faded Library Background Image */}
+        {/* Faded Library Background */}
         <div
-          className="absolute inset-0 opacity-25 pointer-events-none"
+          className="absolute inset-0 opacity-15 blur-sm animate-pulse"
           style={{
-            backgroundImage: `
-              linear-gradient(90deg, rgba(15,23,42,0.8) 0%, transparent 50%, rgba(15,23,42,0.8) 100%),
-              repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(59,130,246,0.05) 40px, rgba(59,130,246,0.05) 80px),
-              repeating-linear-gradient(90deg, transparent, transparent 30px, rgba(34,197,94,0.03) 30px, rgba(34,197,94,0.03) 60px)
-            `,
-            backgroundSize: "100% 100%, 100% 200px, 200px 100%",
+            backgroundImage:
+              'url("https://images.pexels.com/photos/8045884/pexels-photo-8045884.jpeg")',
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+            animationDuration: "6s",
           }}
         ></div>
 

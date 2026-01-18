@@ -192,7 +192,7 @@ export default function Index() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative py-20 md:py-32 overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
+      <section className="relative py-32 md:py-48 overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
         {/* Faded Library Background */}
         <div
           className="absolute inset-0 opacity-15 blur-sm animate-pulse"

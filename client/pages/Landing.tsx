@@ -22,6 +22,7 @@ export default function Landing() {
               'url("https://images.pexels.com/photos/8045884/pexels-photo-8045884.jpeg")',
             backgroundSize: "cover",
             backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
             animationDuration: "6s",
           }}
         ></div>

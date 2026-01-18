@@ -105,8 +105,8 @@ export default function Landing() {
               and{" "}
               <span className="text-blue-300 font-bold">
                 countless articles
-              </span>
-              {" "}curated by leading academics worldwide.
+              </span>{" "}
+              curated by leading academics worldwide.
             </p>
 
             {/* CTA Buttons */}

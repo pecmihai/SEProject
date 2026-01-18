@@ -413,124 +413,12 @@ export default function Index() {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-blue-500/30 bg-slate-900/80 py-16">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
-            <div>
-              <h4 className="font-black text-white mb-4 uppercase tracking-widest text-sm">
-                Library
-              </h4>
-              <ul className="space-y-3 text-sm">
-                <li>
-                  <Link
-                    to="/"
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    Browse
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/"
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    Categories
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/"
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    New Arrivals
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-black text-white mb-4 uppercase tracking-widest text-sm">
-                Account
-              </h4>
-              <ul className="space-y-3 text-sm">
-                <li>
-                  <Link
-                    to="/library"
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    My Library
-                  </Link>
-                </li>
-                <li>
-                  <button
-                    onClick={handleLogout}
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    Sign Out
-                  </button>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-black text-white mb-4 uppercase tracking-widest text-sm">
-                Resources
-              </h4>
-              <ul className="space-y-3 text-sm">
-                <li>
-                  <Link
-                    to="/"
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    Help Center
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/"
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/"
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    Contact
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-black text-white mb-4 uppercase tracking-widest text-sm">
-                Legal
-              </h4>
-              <ul className="space-y-3 text-sm">
-                <li>
-                  <Link
-                    to="/"
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    Privacy Policy
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/"
-                    className="text-blue-300/70 hover:text-blue-200 transition-colors font-medium"
-                  >
-                    Terms of Service
-                  </Link>
-                </li>
-              </ul>
-            </div>
+      <footer className="border-t border-blue-500/30 bg-slate-900/80 py-12">
+        <div className="container mx-auto px-4 flex flex-col items-center">
+          <div className="text-sm text-blue-300/60 font-semibold text-center">
+            © 2026 Big Library. All rights reserved.
           </div>
-
-          <div className="border-t border-blue-500/30 pt-8 flex justify-center items-center">
-            <p className="text-sm text-blue-300/60 font-semibold text-center">
-              © 2026 Big Library. All rights reserved.
-            </p>
-          </div>
+          <div />
         </div>
       </footer>
     </div>

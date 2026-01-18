@@ -80,7 +80,7 @@ export default function Landing() {
         {/* Grid pattern overlay */}
         <div className="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_1px)] bg-[size:40px_40px]"></div>
 
-        <div className="container mx-auto px-4 relative z-10">
+        <div className="container mx-auto px-4 relative z-10 -mt-2.5">
           <div className="max-w-5xl mx-auto text-center">
             {/* Badge */}
             <div className="inline-block mb-6 px-6 py-3 bg-gradient-to-r from-blue-500/20 to-cyan-500/20 border border-blue-500/50 rounded-full backdrop-blur-sm hover:border-blue-400/80 transition-all duration-300">

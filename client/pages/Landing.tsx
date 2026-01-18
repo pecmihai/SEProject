@@ -57,6 +57,18 @@ export default function Landing() {
 
       {/* Hero Section */}
       <section className="relative py-32 md:py-48 overflow-hidden">
+        {/* Faded Library Background */}
+        <div
+          className="absolute inset-0 opacity-15 blur-sm animate-pulse"
+          style={{
+            backgroundImage:
+              'url("https://images.pexels.com/photos/8045884/pexels-photo-8045884.jpeg")',
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+            animationDuration: "6s",
+          }}
+        ></div>
         {/* Decorative elements */}
         <div className="absolute top-10 left-10 w-80 h-80 bg-blue-500/20 rounded-full blur-3xl opacity-50"></div>
         <div className="absolute bottom-0 right-10 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl opacity-50"></div>

@@ -242,9 +242,7 @@ export default function Library() {
               <ChevronLeft className="h-5 w-5 text-blue-300 group-hover:text-blue-200 transition-colors" />
             </Link>
             <Link to="/" className="flex items-center gap-3 group">
-              <div className="bg-gradient-to-br from-purple-600 via-blue-500 via-cyan-400 to-pink-500 rounded-xl p-3 group-hover:shadow-3xl group-hover:shadow-purple-500/80 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
-                <BookOpen className="h-7 w-7 text-white drop-shadow-lg" />
-              </div>
+              <AppLogo size="lg" className="drop-shadow-lg group-hover:drop-shadow-xl transition-all group-hover:scale-110 group-hover:rotate-3" />
               <div className="hidden sm:block">
                 <h1 className="font-black text-2xl bg-gradient-to-r from-purple-400 via-blue-400 via-cyan-300 to-pink-400 bg-clip-text text-transparent drop-shadow-lg">
                   Big Library

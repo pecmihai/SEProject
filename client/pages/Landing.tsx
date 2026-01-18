@@ -28,9 +28,9 @@ export default function Landing() {
       <header className="sticky top-0 z-50 bg-slate-900/80 backdrop-blur border-b border-blue-500/30">
         <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 group relative z-20">
-            <div className="bg-gradient-to-br from-purple-600 via-blue-500 via-cyan-400 to-pink-500 rounded-xl p-3 group-hover:shadow-3xl group-hover:shadow-purple-500/80 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
-              <BookOpen className="h-7 w-7 text-white drop-shadow-lg" />
+          <Link to="/" className="flex items-center gap-3 group">
+            <div className="rounded-lg p-2 group-hover:shadow-2xl group-hover:shadow-blue-500/50 transition-all duration-300">
+              <AppLogo size="lg" className="text-white" />
             </div>
             <div className="hidden sm:block">
               <h1 className="font-black text-2xl bg-gradient-to-r from-purple-400 via-blue-400 via-cyan-300 to-pink-400 bg-clip-text text-transparent drop-shadow-lg">

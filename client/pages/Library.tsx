@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { Link } from "react-router-dom";
 import { useAuth } from "@/lib/auth-context";
+import { AppLogo } from "@/components/AppLogo";
 import { useGoogleBooks, type BookItem } from "@/lib/useGoogleBooks";
 import { BookCard } from "@/components/BookCard";
 import { Button } from "@/components/ui/button";

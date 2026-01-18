@@ -1,13 +1,14 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
+import { AppLogo } from "@/components/AppLogo";
 import {
-  BookOpen,
   Users,
   BarChart3,
   LogIn,
   UserPlus,
   ArrowRight,
   Sparkles,
+  BookOpen,
 } from "lucide-react";
 
 export default function Landing() {

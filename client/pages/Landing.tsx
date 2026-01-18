@@ -100,14 +100,13 @@ export default function Landing() {
 
             {/* Description */}
             <p className="text-xl md:text-2xl text-blue-200/90 mb-12 max-w-3xl mx-auto leading-relaxed font-medium">
-              Dive into a treasure trove of{" "}
+              Explore{" "}
               <span className="text-cyan-300 font-bold">1 million+ books</span>{" "}
               and{" "}
               <span className="text-blue-300 font-bold">
                 countless articles
               </span>
-              . Curated by the world's leading academics. Your gateway to
-              unlimited intellectual discovery.
+              {" "}curated by leading academics worldwide.
             </p>
 
             {/* CTA Buttons */}

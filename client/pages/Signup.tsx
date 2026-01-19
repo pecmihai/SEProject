@@ -34,7 +34,7 @@ export default function Signup() {
 
     try {
       await signUp(email, password);
-      navigate("/library");
+      navigate("/");
     } catch (err) {
       const message =
         err instanceof Error

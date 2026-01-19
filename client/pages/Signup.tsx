@@ -34,7 +34,10 @@ export default function Signup() {
 
     try {
       await signUp(email, password);
-      navigate("/");
+      // Add a small delay to ensure auth state updates before navigation
+      setTimeout(() => {
+        navigate("/", { replace: true });
+      }, 100);
     } catch (err) {
       const message =
         err instanceof Error

@@ -82,21 +82,24 @@ function AuthRoutes() {
       )}
       {/* Authenticated routes */}
       {user && (
-        <>
-          <Route path="/" element={<Index />} />
-          <Route path="/library" element={<Library />} />
-          <Route path="/articles" element={<Articles />} />
-          <Route
-            path="/admin"
-            element={
-              <AdminRoute>
-                <AdminDashboard />
-              </AdminRoute>
-            }
-          />
-          <Route path="*" element={<NotFound />} />
-        </>
-      )}
+  <>
+    <Route path="/" element={<Index />} />
+    <Route path="/library" element={<Library />} />
+    <Route path="/articles" element={<Articles />} />
+    <Route
+      path="/admin"
+      element={
+        <AdminRoute>
+          <AdminDashboard />
+        </AdminRoute>
+      }
+    />
+
+    {/* ✅ redirect unknown auth routes instead of 404 */}
+    <Route path="*" element={<Navigate to="/library" replace />} />
+  </>
+)}
+
     </Routes>
   );
 }

@@ -22,7 +22,7 @@ export default function Login() {
 
     try {
       await signIn(email, password);
-      navigate("/library");
+      navigate("/");
     } catch (err) {
       const message =
         err instanceof Error
